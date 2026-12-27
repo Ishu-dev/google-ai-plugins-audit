@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Item 4: 20 Free Google AI Plugins & Agent Tools Audit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="top">
+      <div>
+        <span class="kicker">MASTER_TODO ITEM 4 · REEL DhQYMHcvjAz</span>
+        <h1>20 Free Google AI Plugins &amp; Agent Tools</h1>
+        <p class="lead">Audited from the Elephant Goldfish reel (DhQYMHcvjAz) and official Google open-source agent repositories. Filter by category, check what is already installed vs. new, and copy exact install commands.</p>
+      </div>
+      <div class="stats" id="statsBar"></div>
+    </header>
+
+    <section class="controls">
+      <input id="searchInput" type="search" placeholder="Search plugin, repo, or capability (e.g. gws, mcp, stitch, database)..." />
+      <div class="filters" id="catFilters" role="group" aria-label="Category filter"></div>
+      <div class="status-filters" id="statusFilters" role="group" aria-label="Status filter">
+        <button class="pill is-active" data-status="all" type="button">All (20)</button>
+        <button class="pill" data-status="recommended" type="button">Worth trying</button>
+        <button class="pill" data-status="installed" type="button">Already have</button>
+        <button class="pill" data-status="skipped" type="button">Tested / skip</button>
+      </div>
+    </section>
+
+    <section class="grid" id="pluginGrid"></section>
+
+    <footer class="foot">
+      <span>Built from reelscan transcript of DhQYMHcvjAz + official Google open-source agent repos. No credentials or paid APIs required to browse.</span>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
